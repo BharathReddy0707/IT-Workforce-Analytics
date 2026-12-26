@@ -1,0 +1,31 @@
+EmployeeID,Age,Gender,Department,JobRole,Education,MonthlyIncome,YearsAtCompany,JobSatisfaction,WorkLifeBalance,OverTime,Attrition,PerformanceRating
+1001,34,Male,Engineering,Software Engineer,B.Tech,85000,4,3,3,Yes,No,3
+1002,29,Female,Engineering,Data Analyst,B.Tech,72000,2,4,4,No,No,4
+1003,41,Male,Engineering,Tech Lead,M.Tech,145000,9,3,2,Yes,No,4
+1004,26,Female,QA,QA Engineer,B.Sc,54000,1,2,2,Yes,Yes,3
+1005,31,Male,Engineering,Backend Developer,B.Tech,92000,3,4,3,No,No,3
+1006,38,Female,HR,HR Manager,MBA,98000,6,4,4,No,No,4
+1007,27,Male,Sales,Business Analyst,MBA,68000,2,2,2,Yes,Yes,3
+1008,45,Male,Engineering,Engineering Manager,M.Tech,185000,12,4,3,No,No,4
+1009,24,Female,Support,IT Support Specialist,B.Sc,42000,1,3,3,No,Yes,3
+1010,33,Male,Engineering,DevOps Engineer,B.Tech,110000,5,3,3,Yes,No,4
+1011,30,Female,Data Science,Data Scientist,M.Tech,128000,3,4,4,No,No,4
+1012,28,Male,Engineering,Frontend Developer,B.Tech,78000,2,2,2,Yes,Yes,3
+1013,36,Female,Sales,Account Manager,MBA,105000,7,3,3,No,No,3
+1014,25,Male,QA,Automation Tester,B.Tech,58000,1,3,3,No,No,3
+1015,42,Female,HR,Talent Acquisition Lead,MBA,89000,8,4,4,No,No,4
+1016,32,Male,Data Science,BI Developer,B.Tech,96000,4,3,3,No,No,3
+1017,29,Female,Engineering,Software Engineer,B.Tech,82000,3,2,2,Yes,Yes,3
+1018,39,Male,Support,System Administrator,B.Tech,74000,8,4,3,No,No,3
+1019,27,Female,Engineering,UI/UX Designer,B.Des,76000,2,4,4,No,No,4
+1020,35,Male,Sales,Sales Executive,BBA,64000,5,1,2,Yes,Yes,3
+1021,44,Female,Engineering,Principal Architect,M.Tech,195000,11,4,3,No,No,4
+1022,26,Male,Data Science,Junior Data Analyst,B.Tech,62000,1,3,3,No,No,3
+1023,37,Female,QA,QA Lead,M.Tech,112000,7,3,3,Yes,No,4
+1024,31,Male,Support,Network Engineer,B.Tech,69000,4,3,4,No,No,3
+1025,28,Female,HR,HR Executive,MBA,52000,2,2,3,No,Yes,3
+1026,40,Male,Engineering,Cloud Architect,M.Tech,168000,9,4,3,No,No,4
+1027,25,Female,Engineering,Software Engineer,B.Tech,70000,1,2,2,Yes,Yes,3
+1028,33,Male,Data Science,ML Engineer,M.Tech,138000,4,4,3,Yes,No,4
+1029,30,Female,Sales,Business Analyst,MBA,75000,3,3,3,No,No,3
+1030,46,Male,HR,HR Director,MBA,175000,14,4,4,No,No,4
